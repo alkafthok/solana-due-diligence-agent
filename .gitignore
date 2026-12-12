@@ -1,0 +1,4 @@
+.env
+memo-*.md
+!sample-memo-*.md
+node_modules/
